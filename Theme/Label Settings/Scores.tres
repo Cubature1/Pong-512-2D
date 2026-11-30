@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://ddl6b2een7s5n"]
+
+[ext_resource type="FontFile" uid="uid://rv123xujf7li" path="res://fonts/VCR_OSD_MONO_1.001.ttf" id="1_o5brk"]
+
+[resource]
+font = ExtResource("1_o5brk")
+font_size = 64

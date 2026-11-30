@@ -1,12 +1,9 @@
 [gd_scene format=3 uid="uid://bywenvdnwntvt"]
 
-[ext_resource type="FontFile" uid="uid://rv123xujf7li" path="res://fonts/VCR_OSD_MONO_1.001.ttf" id="1_yubou"]
-[ext_resource type="Script" uid="uid://bd2fkfxm711yx" path="res://scripts/player_score.gd" id="2_u001w"]
-[ext_resource type="Script" uid="uid://dnq5rwn0x2gcg" path="res://scripts/cpu_score.gd" id="3_u2dgd"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_ke0wg"]
-font = ExtResource("1_yubou")
-font_size = 64
+[ext_resource type="LabelSettings" uid="uid://ddl6b2een7s5n" path="res://Theme/Label Settings/Scores.tres" id="1_u2dgd"]
+[ext_resource type="Script" uid="uid://bd2fkfxm711yx" path="res://scripts/ui/player_score.gd" id="2_u001w"]
+[ext_resource type="Script" uid="uid://dnq5rwn0x2gcg" path="res://scripts/ui/cpu_score.gd" id="3_u2dgd"]
+[ext_resource type="Script" uid="uid://bnsryoyscs42x" path="res://scripts/ui/gamespeed.gd" id="4_bt76a"]
 
 [node name="GameUI" type="Control" unique_id=113539159]
 layout_mode = 3
@@ -23,7 +20,7 @@ offset_bottom = 57.0
 offset_transform_enabled = true
 offset_transform_position = Vector2(64, 64)
 text = "00"
-label_settings = SubResource("LabelSettings_ke0wg")
+label_settings = ExtResource("1_u2dgd")
 script = ExtResource("2_u001w")
 
 [node name="CPUScore" type="Label" parent="." unique_id=573492125]
@@ -37,6 +34,16 @@ grow_horizontal = 0
 offset_transform_enabled = true
 offset_transform_position = Vector2(-64, 64)
 text = "00"
-label_settings = SubResource("LabelSettings_ke0wg")
+label_settings = ExtResource("1_u2dgd")
 horizontal_alignment = 2
 script = ExtResource("3_u2dgd")
+
+[node name="Label" type="Label" parent="." unique_id=205785330]
+layout_mode = 0
+offset_left = 1205.0
+offset_right = 1245.0
+offset_bottom = 23.0
+text = "00"
+label_settings = ExtResource("1_u2dgd")
+horizontal_alignment = 1
+script = ExtResource("4_bt76a")

@@ -12,6 +12,7 @@ var speed: int = base_speed
 
 var player_score: int
 var cpu_score: int
+var rounds_played: int
 #endregion
 
 
