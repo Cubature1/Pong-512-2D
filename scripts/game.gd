@@ -4,9 +4,9 @@ var ball_position
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	Global.rounds_played = Global.cpu_score + Global.player_score
 	Global.speed = Global.base_speed # Reset speed
-	Global.speed *= 1 + (Global.rounds_played / 10)
+	Global.rounds_played = Global.cpu_score + Global.player_score
+	# Global.speed *= (1 + (Global.rounds_played / 10))
 	$PlayerPaddle.set_position($PlayerStartPosition.get_position())
 	$CPUPaddle.set_position($CPUStartPosition.get_position())
 	$Ball.set_position($BallStartPosition.get_position())

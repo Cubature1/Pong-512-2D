@@ -38,12 +38,18 @@ label_settings = ExtResource("1_u2dgd")
 horizontal_alignment = 2
 script = ExtResource("3_u2dgd")
 
-[node name="Label" type="Label" parent="." unique_id=205785330]
-layout_mode = 0
-offset_left = 1205.0
-offset_right = 1245.0
-offset_bottom = 23.0
-text = "00"
+[node name="GameSpeed" type="Label" parent="." unique_id=205785330]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -75.0
+offset_right = 75.0
+offset_bottom = 57.0
+grow_horizontal = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 64)
+text = "000"
 label_settings = ExtResource("1_u2dgd")
 horizontal_alignment = 1
 script = ExtResource("4_bt76a")
