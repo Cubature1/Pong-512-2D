@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://f34k8vdhb7jb"]
 
-[ext_resource type="Script" uid="uid://xm6kfhhjiq3r" path="res://scripts/margin_container.gd" id="1_mhnvy"]
+[ext_resource type="Script" uid="uid://xm6kfhhjiq3r" path="res://scripts/menu/margin_container.gd" id="1_mhnvy"]
 [ext_resource type="FontFile" uid="uid://rv123xujf7li" path="res://fonts/VCR_OSD_MONO_1.001.ttf" id="2_4ytvr"]
-[ext_resource type="Script" uid="uid://6q1is5dl5oya" path="res://scripts/title_version_number.gd" id="3_g3eks"]
-[ext_resource type="Script" uid="uid://cps367e7ijk14" path="res://scripts/play_button.gd" id="4_4ytvr"]
+[ext_resource type="Script" uid="uid://6q1is5dl5oya" path="res://scripts/menu/title_version_number.gd" id="3_g3eks"]
+[ext_resource type="Script" uid="uid://cps367e7ijk14" path="res://scripts/menu/play_button.gd" id="4_4ytvr"]
 [ext_resource type="Script" uid="uid://dom0jyicggcjt" path="res://scripts/exit_button.gd" id="4_v86rl"]
 
 [sub_resource type="Theme" id="Theme_ke0wg"]
