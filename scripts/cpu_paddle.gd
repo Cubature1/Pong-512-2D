@@ -21,7 +21,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	var velocity: Vector2 = Vector2.ZERO
-	speed = Global.speed * .5
+	speed = Global.speed / (2 * (2 * (float(Global.speed) / float(Global.base_speed))))
 	ball_position = ball.get_position()
 	if ball_position.y > position.y:
 		velocity.y += 1
@@ -30,7 +30,7 @@ func _process(delta: float) -> void:
 	if velocity.length() > 0:
 		velocity = velocity.normalized() * speed
 	position += velocity * delta
-	position = position.clamp(Vector2(
-		paddle_width,paddle_height),
+	position = position.clamp(
+		Vector2(paddle_width,paddle_height),
 		screen_size - Vector2(paddle_width,paddle_height),
 		)

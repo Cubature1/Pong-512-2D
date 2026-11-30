@@ -17,7 +17,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta) -> void:
 	var velocity = Vector2.ZERO
-	speed = Global.speed * .5
+	speed = Global.speed / (2 * (2 * (float(Global.speed) / float(Global.base_speed)))) 
 	if Input.is_action_pressed("move_up"):
 		velocity.y -= 1
 	if Input.is_action_pressed("move_down"):
