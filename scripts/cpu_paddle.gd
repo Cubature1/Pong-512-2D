@@ -10,6 +10,12 @@ var speed = Global.speed
 @onready var ball = $"../Ball"
 var ball_position
 
+
+func ball_distance() -> int:
+	return 0
+	
+
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	screen_size = get_viewport_rect().size
@@ -21,8 +27,8 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	var velocity: Vector2 = Vector2.ZERO
-	speed = Global.speed / (2 * (2 * (float(Global.speed) / float(Global.base_speed))))
 	ball_position = ball.get_position()
+	speed = Global.speed * clamp((abs(position.y - ball_position.y) / 70), 0, 1)
 	if ball_position.y > position.y:
 		velocity.y += 1
 	elif ball_position.y < position.y:

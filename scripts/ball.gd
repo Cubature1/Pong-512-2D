@@ -24,20 +24,19 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if velocity.length() > 0:
-		velocity = velocity.normalized() * speed
+	velocity = Vector2(velocity.normalized().x * speed, velocity.normalized().y * speed)
 	position += velocity * delta
 	position = position.clamp(Vector2(9,9), screen_size - Vector2(9,9))
 
 
 func _on_vertical_bound_hit(area: Area2D) -> void:
 	velocity = velocity * Vector2(1,-1) # Change heading
-	Global.speed *= 1.1
+	Global.speed *= 1.01
 
 func _on_player_paddle_hit(area: Area2D) -> void:
 	velocity = velocity * Vector2(-1,1) # Change heading
-	Global.speed *= 1.1
+	Global.speed *= 1.05
 
 func _on_cpu_paddle_hit(area: Area2D) -> void:
 	velocity = velocity * Vector2(-1,1) # Change heading
-	Global.speed *= 1.1
+	Global.speed *= 1.05

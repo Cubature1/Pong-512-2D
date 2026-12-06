@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://bywenvdnwntvt"]
 
-[ext_resource type="LabelSettings" uid="uid://ddl6b2een7s5n" path="res://Theme/Label Settings/Scores.tres" id="1_u2dgd"]
+[ext_resource type="LabelSettings" uid="uid://ddl6b2een7s5n" path="res://themes/LabelSettings/Scores.tres" id="1_u2dgd"]
 [ext_resource type="Script" uid="uid://bd2fkfxm711yx" path="res://scripts/ui/player_score.gd" id="2_u001w"]
 [ext_resource type="Script" uid="uid://dnq5rwn0x2gcg" path="res://scripts/ui/cpu_score.gd" id="3_u2dgd"]
 [ext_resource type="Script" uid="uid://bnsryoyscs42x" path="res://scripts/ui/gamespeed.gd" id="4_bt76a"]
+[ext_resource type="FontFile" uid="uid://rv123xujf7li" path="res://fonts/VCR_OSD_MONO_1.001.ttf" id="5_bt76a"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ke0wg"]
+font = ExtResource("5_bt76a")
 
 [node name="GameUI" type="Control" unique_id=113539159]
 layout_mode = 3
@@ -53,3 +57,19 @@ text = "000"
 label_settings = ExtResource("1_u2dgd")
 horizontal_alignment = 1
 script = ExtResource("4_bt76a")
+
+[node name="GameSpeedUnit" type="Label" parent="GameSpeed" unique_id=629010690]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -29.0
+offset_top = -15.0
+grow_horizontal = 0
+grow_vertical = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(1, 12)
+text = "speed/sec"
+label_settings = SubResource("LabelSettings_ke0wg")
