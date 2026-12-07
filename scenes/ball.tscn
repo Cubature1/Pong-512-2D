@@ -25,3 +25,5 @@ shape = SubResource("CircleShape2D_ke0wg")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=924741941]
 texture = SubResource("GradientTexture2D_f1ek4")
+
+[node name="HitSoundEmitter" type="AudioStreamPlayer2D" parent="." unique_id=266977814]

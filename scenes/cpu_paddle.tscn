@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://bt682o8kwhy3v" path="res://scripts/paddle_shape.gd" id="2_3c02m"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8fu30"]
-size = Vector2(32, 200)
+size = Vector2(32, 190)
 
 [node name="CPUPaddle" type="Area2D" unique_id=1147024350]
 script = ExtResource("1_74jdg")

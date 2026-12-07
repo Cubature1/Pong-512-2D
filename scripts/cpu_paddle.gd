@@ -6,6 +6,7 @@ var screen_size
 var paddle_height = Global.paddle_height
 var paddle_width = Global.paddle_width
 var speed = Global.speed
+var velocity: Vector2 = Vector2.ZERO
 
 @onready var ball = $"../Ball"
 var ball_position
@@ -26,9 +27,9 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	var velocity: Vector2 = Vector2.ZERO
+	velocity = Vector2.ZERO
 	ball_position = ball.get_position()
-	speed = Global.speed * clamp((abs(position.y - ball_position.y) / 70), 0, 1)
+	speed = Global.speed * clamp((abs(position.y - ball_position.y) / 165), 0, 1)
 	if ball_position.y > position.y:
 		velocity.y += 1
 	elif ball_position.y < position.y:

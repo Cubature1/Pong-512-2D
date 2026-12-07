@@ -17,6 +17,10 @@ run/main_scene="uid://f34k8vdhb7jb"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="uid://p3q7wq6064vt"
 
+[audio]
+
+buses/default_bus_layout=""
+
 [autoload]
 
 Global="*uid://oc1sp30hp1t"

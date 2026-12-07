@@ -1,9 +1,15 @@
 extends Node
 
+
 var ball_position
+@onready var emitter = $GameSound
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	if Global.cheers:
+		Global.emit_sound(emitter, "res://sounds/score.wav")
+		Global.cheers = false
 	Global.speed = Global.base_speed # Reset speed
 	Global.rounds_played = Global.cpu_score + Global.player_score
 	# Global.speed *= (1 + (Global.rounds_played / 10))

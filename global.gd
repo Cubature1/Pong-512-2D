@@ -7,8 +7,10 @@ var paddle_height: int = 88
 ## Paddle width in pixels (relative)
 var paddle_width: int = 16
 ## Paddle speed
-var base_speed: int = 500 # Base speed
+var base_speed: int = 1000 # Base speed
 var speed: int = base_speed
+
+var cheers: bool = false
 
 var player_score: int
 var cpu_score: int
@@ -19,6 +21,10 @@ var rounds_played: int
 #region Functions
 # randint is not in use but I am keeping it just in case.
 ## Returns a value between min and max, inclusive.
+func emit_sound(emitter, stream) -> void:
+	emitter.stream = AudioStreamWAV.load_from_file(stream)
+	emitter.play()
+
 func randint(min: int, max: int) -> int:  
 	return (randi() % (max + 1)) + min
 

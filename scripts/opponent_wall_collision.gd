@@ -7,6 +7,7 @@ func _ready() -> void:
 
 
 func _on_area_entered(area: Area2D) -> void:
+	Global.cheers = true
 	print("Hit! Player Score: ", Global.player_score)
 #	SignalBus.score_changed.emit()
 	Global.player_score += 1

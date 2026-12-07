@@ -91,6 +91,8 @@ position = Vector2(640, 360)
 position = Vector2(1216, 360)
 monitorable = false
 
+[node name="GameSound" type="AudioStreamPlayer" parent="." unique_id=269197613]
+
 [connection signal="area_entered" from="Collisions/Floor" to="Ball" method="_on_vertical_bound_hit"]
 [connection signal="area_entered" from="Collisions/Ceiling" to="Ball" method="_on_vertical_bound_hit"]
 [connection signal="area_entered" from="PlayerPaddle" to="Ball" method="_on_player_paddle_hit"]

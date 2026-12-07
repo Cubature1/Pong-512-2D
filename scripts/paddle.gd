@@ -7,6 +7,7 @@ var paddle_height = Global.paddle_height
 var paddle_width = Global.paddle_width
 var speed = Global.speed
 var move_speed = 0
+var velocity: Vector2
 
 var up_pressed_time: float
 var down_pressed_time: float
@@ -20,7 +21,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta) -> void:
-	var velocity = Vector2.ZERO
+	velocity = Vector2.ZERO
 	speed = Global.speed * 3/4
 	#print(Input.is_action_pressed("move_up"))
 	if Input.is_action_pressed("move_up"):
@@ -30,7 +31,6 @@ func _process(delta) -> void:
 	if Input.is_action_pressed("move_down"):
 		velocity.y += delta
 		down_pressed_time += delta
-		print(down_pressed_time)
 	else: down_pressed_time = 0
 	move_speed = speed * clamp((max(up_pressed_time,down_pressed_time) / (.1 * speed / Global.base_speed)) , 0 , 1 )
 	if velocity.length() > 0:
