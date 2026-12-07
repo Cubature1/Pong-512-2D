@@ -22,7 +22,7 @@ var rounds_played: int
 # randint is not in use but I am keeping it just in case.
 ## Returns a value between min and max, inclusive.
 func emit_sound(emitter, stream) -> void:
-	emitter.stream = AudioStreamWAV.load_from_file(stream)
+	emitter.stream = load(stream)
 	emitter.play()
 
 func randint(min: int, max: int) -> int:  
