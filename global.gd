@@ -20,11 +20,12 @@ var rounds_played: int
 
 #region Functions
 # randint is not in use but I am keeping it just in case.
-## Returns a value between min and max, inclusive.
+## Plays a sound from the chosen sound player
 func emit_sound(emitter, stream) -> void:
 	emitter.stream = load(stream)
 	emitter.play()
-
+	
+## Returns a value between min and max, inclusive.
 func randint(min: int, max: int) -> int:  
 	return (randi() % (max + 1)) + min
 

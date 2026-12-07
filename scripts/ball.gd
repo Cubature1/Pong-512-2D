@@ -32,19 +32,19 @@ func _process(delta: float) -> void:
 
 
 
-func _on_vertical_bound_hit(area: Area2D) -> void:
+func _on_vertical_bound_hit(area: Area2D) -> void:  # Ceiling or floor hit
 	velocity = velocity * Vector2(1.1,-1) # Change heading
 	Global.emit_sound(HitSoundEmitter, "res://sounds/boop2.wav")
 	# Global.speed *= 1.01
 
 	
 
-func _on_player_paddle_hit(area: Area2D) -> void:
+func _on_player_paddle_hit(area: Area2D) -> void:  # Player's paddle hit
 	velocity = velocity * Vector2(-1,1) + (($"../PlayerPaddle".velocity / 3)) # Change heading
 	Global.emit_sound(HitSoundEmitter, "res://sounds/boop1.wav")
 	# Global.speed *= 1.05
 
-func _on_cpu_paddle_hit(area: Area2D) -> void:
+func _on_cpu_paddle_hit(area: Area2D) -> void:  # Opponent paddle hit
 	velocity = velocity * Vector2(-1,1) + (($"../CPUPaddle".velocity)) # Change heading
 	Global.emit_sound(HitSoundEmitter, "res://sounds/boop1.wav")
 	# Global.speed *= 1.05

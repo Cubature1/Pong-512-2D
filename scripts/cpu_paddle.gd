@@ -12,11 +12,6 @@ var velocity: Vector2 = Vector2.ZERO
 var ball_position
 
 
-func ball_distance() -> int:
-	return 0
-	
-
-
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	screen_size = get_viewport_rect().size
@@ -29,7 +24,9 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	velocity = Vector2.ZERO
 	ball_position = ball.get_position()
+	# Opponent slows down when lined up with the ball.
 	speed = Global.speed * clamp((abs(position.y - ball_position.y) / 165), 0, 1)
+	# Opponent decides which direction to move in
 	if ball_position.y > position.y:
 		velocity.y += 1
 	elif ball_position.y < position.y:
